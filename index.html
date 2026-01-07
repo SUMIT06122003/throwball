@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thane Thunderbolts Throwball Club</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0b0b0b;
+    color:#fff;
+    line-height:1.6;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,#ffd400,#ffb700);
+    color:#000;
+    text-align:center;
+    padding:50px 20px;
+    animation: slideDown 1s ease;
+}
+
+header img{
+    width:100px;
+    margin-bottom:10px;
+    animation: pulseLogo 2s infinite;
+}
+
+@keyframes pulseLogo{
+    0%{transform:scale(1)}
+    50%{transform:scale(1.05)}
+    100%{transform:scale(1)}
+}
+
+header h1{
+    font-size:3rem;
+    font-weight:800;
+}
+
+header p{
+    font-size:1.2rem;
+    font-weight:600;
+}
+
+/* SECTIONS */
+section{
+    padding:60px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* SECTION TITLES */
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+}
+
+.section-title.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.section-title h2{
+    color:#ffd400;
+    font-size:2.4rem;
+}
+
+/* CARDS */
+.card{
+    background:#161616;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.6);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(255,212,0,0.25);
+}
+
+/* COACH */
+.coach{
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:30px;
+    align-items:center;
+}
+
+.coach img{
+    width:100%;
+    border-radius:15px;
+    border:4px solid #ffd400;
+    transition:0.4s;
+}
+
+.coach img:hover{
+    transform:scale(1.08);
+}
+
+.badge{
+    background:#ffd400;
+    color:#000;
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:25px;
+    font-weight:900;
+    margin:12px 0;
+}
+
+/* PROGRAMS */
+.programs{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.program{
+    background:#1d1d1d;
+    padding:25px;
+    border-left:5px solid #ffd400;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.program:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 30px rgba(255,212,0,0.25);
+}
+
+.program h4{
+    color:#ffd400;
+    margin-bottom:8px;
+}
+
+/* BUTTONS */
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    display:inline-block;
+    margin:10px;
+    padding:14px 28px;
+    background:#ffd400;
+    color:#000;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:800;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    transform:scale(1.08);
+}
+
+.admission-btn{
+    margin-top:20px;
+    display:inline-block;
+    padding:16px 36px;
+    background:linear-gradient(135deg,#ffd400,#ffb700);
+    color:#000;
+    border-radius:40px;
+    font-weight:900;
+    letter-spacing:1px;
+    text-decoration:none;
+    box-shadow:0 0 25px #ffd400;
+    animation: glow 2s infinite;
+}
+
+@keyframes glow{
+    0%{box-shadow:0 0 15px #ffd400}
+    50%{box-shadow:0 0 35px #ffd400}
+    100%{box-shadow:0 0 15px #ffd400}
+}
+
+/* INSTAGRAM */
+.instagram iframe{
+    width:100%;
+    max-width:540px;
+    height:480px;
+    border-radius:15px;
+    border:none;
+}
+
+/* FOOTER */
+footer{
+    background:#000;
+    text-align:center;
+    padding:20px;
+    color:#aaa;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:#fff;
+    padding:15px;
+    border-radius:50%;
+    font-size:24px;
+    text-decoration:none;
+    animation: float 2s infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-6px)}
+    100%{transform:translateY(0)}
+}
+
+/* ANIMATIONS */
+@keyframes slideDown{
+    from{transform:translateY(-60px);opacity:0}
+    to{transform:translateY(0);opacity:1}
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .coach{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="l.jpeg" alt="Thane Thunderbolts Logo">
+    <h1>Thane Thunderbolts</h1>
+    <p>Professional Throwball Training Club</p>
+</header>
+
+<section>
+    <div class="section-title"><h2>About Us</h2></div>
+    <div class="card">
+        Thane Thunderbolts Throwball Club is committed to developing elite
+        throwball athletes with championship mindset and professional training.
+    </div>
+</section>
+
+<section>
+    <div class="section-title"><h2>Head Coach</h2></div>
+    <div class="card coach">
+        <img src="Vaibhav.jpg" alt="Coach Vaibhav Mali">
+        <div>
+            <h3>Coach Vaibhav Mali</h3>
+            <div class="badge">5 Times National Player | 3 Times National Champion</div>
+            <p>Represented Maharashtra at National Level.</p>
+            <p><strong>Contact:</strong> 96992 12838</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="section-title"><h2>Training Programs</h2></div>
+    <div class="programs">
+        <div class="program"><h4>Beginner</h4>Fundamentals & rules</div>
+        <div class="program"><h4>Advanced</h4>Match strategy & power</div>
+        <div class="program"><h4>Team Coaching</h4>School & College teams</div>
+        <div class="program"><h4>Fitness</h4>Strength & agility</div>
+    </div>
+</section>
+
+<section>
+    <div class="section-title"><h2>Instagram</h2></div>
+    <div class="card instagram" style="text-align:center;">
+        <iframe src="https://www.instagram.com/thunderbolts_throwball/embed"></iframe>
+    </div>
+</section>
+
+<section>
+    <div class="section-title"><h2>Contact & Admission</h2></div>
+    <div class="contact">
+        <a href="tel:9699212838">Call Now</a>
+        <a href="https://wa.me/919699212838" target="_blank">WhatsApp</a><br>
+        <a href="https://www.instagram.com/direct/new/?username=thunderbolts_throwball"
+           target="_blank"
+           class="admission-btn">⚡ Join Throwball Admission</a>
+    </div>
+</section>
+
+<footer>
+© 2026 Thane Thunderbolts Throwball Club
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919699212838" target="_blank">💬</a>
+
+<script>
+const titles = document.querySelectorAll('.section-title');
+window.addEventListener('scroll', () => {
+  titles.forEach(title => {
+    const pos = title.getBoundingClientRect().top;
+    if(pos < window.innerHeight - 100){
+        title.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
